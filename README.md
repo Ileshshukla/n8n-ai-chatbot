@@ -9,7 +9,7 @@ Chat Trigger → AI Agent, with:
 - **Model:** Groq Chat Model (`openai/gpt-oss-20b`)
 - **Memory:** Simple Memory (keeps recent messages in the session)
 
-![Chatbot output](screenshot.png)
+![Chatbot output](automation%20screenshot.png)
 
 ## How to run
 
